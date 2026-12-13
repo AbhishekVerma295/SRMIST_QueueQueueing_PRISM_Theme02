@@ -1,6 +1,8 @@
 # FixFlow — Smart Guided Troubleshooting Engine
 **Samsung PRISM GenAI Hackathon 2026 (3rd Edition) · Theme 02 · Team SRMIST_QueueQueueing**
 
+This is a Samsung PRISM 4.0 project, and we were in the top 12 all over India. We are now continuing this project on our own.
+
 FixFlow turns a vague device complaint ("screen flickers and goes blank") into a clean, ordered troubleshooting plan:
 - Every step is **grounded in the reference article**, and the code rejects any step the article doesn't support.
 - Every Settings step carries a **one-tap deeplink copied exactly from the official catalog**.
