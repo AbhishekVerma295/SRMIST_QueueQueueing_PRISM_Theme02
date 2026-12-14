@@ -155,3 +155,5 @@ python -m pytest -q                            # contract, API and LLM-path test
 - `starter_kit/Theme 2/` is the official Theme 2 kit (brand-neutral: `voiceassist://` deeplinks, TechCorp/Nexa names). See `starter_kit/SOURCE.md`.
 - `sample_output.json` has descriptions of 8 and 12 words. We follow the spec's rule of exactly 5–7 words starting with "It will".
 - The contract says critical actions come last, so service-centre escalation is listed before restarts and resets.
+
+- Ayushi Paul - Team member
